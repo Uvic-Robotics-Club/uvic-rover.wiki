@@ -1,23 +1,24 @@
 UVic Rover
 
-ROS and Dev environment
+### ROS and Dev environment
+
 [Install ROS](https://github.com/Uvic-Robotics-Club/ROS-rover/wiki/Install-ROS)
 
-General Tutorials 
+### General Tutorials 
 [example 2]
 
-Dev Ops and Comms
+### Dev Ops and Comms
 [Setting up the Jetson]
 [Setting up the Base Station]
 [Setting up RocketM2]
 [Updating CI]
 
-Embedded Software
+### Embedded Software
 [System Diagram]
 [Drive train and Arm]
 
-Navigation
+### Navigation
 [Cameras]
 
-Localization
+### Localization
 [Sensors]
