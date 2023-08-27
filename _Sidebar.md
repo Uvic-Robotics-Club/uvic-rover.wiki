@@ -15,6 +15,8 @@
 
 [Communication Design Document](https://github.com/Uvic-Robotics-Club/ROS-rover/wiki/Communication-Design-Document)
 
+[Serial Communication](https://github.com/Uvic-Robotics-Club/ROS-rover/wiki/Serial-Communication)
+
 [Setting up the Jetson](https://github.com/Uvic-Robotics-Club/ROS-rover/wiki/Setting-up-the-Jetson)
 
 [Setting up the Base Station](https://github.com/Uvic-Robotics-Club/ROS-rover/wiki/Setting-up-the-Base-Station)
