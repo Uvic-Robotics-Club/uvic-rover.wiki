@@ -23,7 +23,7 @@
 
 [Setting up RocketM2]
 
-[Updating CI]
+[Updating CI](https://github.com/Uvic-Robotics-Club/ROS-rover/wiki/Updating-CI)
 
 ### Embedded Software
 [System Diagram]
