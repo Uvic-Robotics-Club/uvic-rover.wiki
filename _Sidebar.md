@@ -2,6 +2,8 @@
 
 ### ROS and Dev environment
 
+[Git Workflow](https://github.com/Uvic-Robotics-Club/ROS-rover/wiki/Git-Workflow)
+
 [Install ROS](https://github.com/Uvic-Robotics-Club/ROS-rover/wiki/Install-ROS)
 
 [Fundamentals ROS](https://github.com/Uvic-Robotics-Club/ROS-rover/wiki/Fundamentals-of-ROS)
