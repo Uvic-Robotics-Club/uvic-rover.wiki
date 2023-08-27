@@ -1,8 +1,10 @@
-UVic Rover
+# UVic Rover
 
 ### ROS and Dev environment
 
 [Install ROS](https://github.com/Uvic-Robotics-Club/ROS-rover/wiki/Install-ROS)
+
+[Fundamentals ROS](https://github.com/Uvic-Robotics-Club/ROS-rover/wiki/Fundamentals-of-ROS)
 
 ### General Tutorials 
 [example 2]
