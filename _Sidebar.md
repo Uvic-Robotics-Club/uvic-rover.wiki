@@ -12,6 +12,9 @@
 [example 2]
 
 ### Dev Ops and Comms
+
+[Communication Design Document](https://github.com/Uvic-Robotics-Club/ROS-rover/wiki/Communication-Design-Document)
+
 [Setting up the Jetson](https://github.com/Uvic-Robotics-Club/ROS-rover/wiki/Setting-up-the-Jetson)
 
 [Setting up the Base Station](https://github.com/Uvic-Robotics-Club/ROS-rover/wiki/Setting-up-the-Base-Station)
