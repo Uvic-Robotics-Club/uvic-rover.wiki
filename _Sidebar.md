@@ -10,8 +10,8 @@
 [example 2]
 
 ### Dev Ops and Comms
-[Setting up the Jetson]
-[Setting up the Base Station]
+[Setting up the Jetson](https://github.com/Uvic-Robotics-Club/ROS-rover/wiki/Setting-up-the-Jetson)
+[Setting up the Base Station] (https://github.com/Uvic-Robotics-Club/ROS-rover/wiki/Setting-up-the-Base-Station)
 [Setting up RocketM2]
 [Updating CI]
 
