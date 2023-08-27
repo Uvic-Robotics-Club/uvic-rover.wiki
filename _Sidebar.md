@@ -31,4 +31,4 @@
 [Cameras]
 
 ### Localization
-[Sensors]
+[Sensors](https://github.com/Uvic-Robotics-Club/ROS-rover/wiki/Localization-Sensors)
