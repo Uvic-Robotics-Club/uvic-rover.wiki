@@ -14,5 +14,10 @@ Dev Ops and Comms
 
 Embedded Software
 [System Diagram]
+[Drive train and Arm]
 
+Navigation
+[Cameras]
 
+Localization
+[Sensors]
