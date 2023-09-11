@@ -4,7 +4,7 @@
 
 [Git Workflow](https://github.com/Uvic-Robotics-Club/ROS-rover/wiki/Git-Workflow)
 
-[Setup Ubuntu](https://github.com/Uvic-Robotics-Club/ROS-rover/wiki/Setup-Ubuntu)
+[Setup Ubuntu](https://github.com/Uvic-Robotics-Club/ROS-rover/wiki/Setup-Ubuntu-and-ROS)
 
 [Fundamentals ROS](https://github.com/Uvic-Robotics-Club/ROS-rover/wiki/Fundamentals-of-ROS)
 
