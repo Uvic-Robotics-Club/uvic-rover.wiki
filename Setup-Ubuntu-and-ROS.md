@@ -16,8 +16,69 @@ https://ubuntu.com/tutorials/how-to-run-ubuntu-desktop-on-a-virtual-machine-usin
 
 
 
-## Set Up Your SSH Key
+## Set Up Your SSH Key (Optional)
 To clone our code repository from Github, you need to add SSH keys so that Github can authenticate you. If you just installed Ubuntu, this will not be configured automatically.
 
 Github explains the SSH process [here](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/adding-a-new-ssh-key-to-your-github-account). Make sure to complete the linked prerequisites to generate an SSH key on your machine. Then add the key to your Github account following the instructions on the page.
 
+## Install ROS
+
+This is the recommended way to install ROS and the only one we will guarantee full support for.
+
+```
+sudo apt install curl git git-lfs python3-pip -y
+sudo sh -c 'echo "deb http://packages.ros.org/ros/ubuntu $(lsb_release -sc) main" > /etc/apt/sources.list.d/ros-latest.list'
+curl -s https://raw.githubusercontent.com/ros/rosdistro/master/ros.asc | sudo apt-key add -
+sudo apt update -y
+sudo apt install ros-noetic-desktop python3-catkin-tools python3-rosdep -y
+```
+
+Then create a catkin workspace directory called "catkin_ws" in your home directory, and clone the ROS-rover repo into it (this doesn't have to be called "catkin_ws" and it doesn't have to be directly in your home directory, but these are the standards we use).
+
+```
+mkdir -p ~/catkin_ws/src
+cd ~/catkin_ws/src
+git clone https://github.com/Uvic-Robotics-Club/ROS-rover.git
+```
+
+Next you need to initialize your catkin workspace:
+
+```
+cd ~/catkin_ws
+source /opt/ros/noetic/setup.bash
+catkin init
+```
+
+Sourcing setup.bash gives your current terminal session access to ROS resources. If you want this done automatically for you add the following to your .bashrc file (which gets run every time you open a new bash terminal) by running this command:
+
+```
+echo "source /opt/ros/noetic/setup.bash" >> ~/.bashrc
+```
+
+Now use rosdep to install all necessary dependencies:
+```
+sudo rosdep init
+rosdep update
+rosdep install --from-paths ~/catkin_ws/src/ --ignore-src -y --rosdistro=noetic
+```
+
+Now build:
+```
+cd ~/catkin_ws
+catkin build
+```
+
+Now that your catkin workspace is ready, you need to source the ROS setup files:
+```
+source ~/catkin_ws/devel/setup.bash
+```
+
+This needs to be done every time you open a new terminal session.
+
+You can also automatically source for this setup.bash as well, although this isn't necessarily recommended since it changes environment variables that could cause issues when you work on other things outside of rover. This only causes issues in some special cases, so if you aren't worried about it, feel free to add the second source to your bashrc file. If this is something you want to avoid, you can at least add a shorter command as an 'alias' to run when you open your terminal:
+
+```
+echo "alias source_uvicrover='source ~/catkin_ws/devel/setup.bash'" >> ~/.bashrc
+```
+
+Then you will only have to enter source_uvicrover each time you open a terminal for rover.
