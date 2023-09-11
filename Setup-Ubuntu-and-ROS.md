@@ -82,3 +82,26 @@ echo "alias source_uvicrover='source ~/catkin_ws/devel/setup.bash'" >> ~/.bashrc
 ```
 
 Then you will only have to enter source_uvicrover each time you open a terminal for rover.
+
+## Install Rosserial
+
+Rosserial is one of the packages we use to allow ROS to run on microcontrollers.
+
+If you do not already have an Arduino IDE installed, download it [from the Arduino website](http://arduino.cc/en/Main/Software). I can only guarantee the **Arduino IDE 1.8.19** (legacy) to work, and I also recommend to get this version. Once installed, launch the application to select your sketchbook location. (See [arduino official website](http://www.arduino.cc/en/Guide/Environment), sketchbook is a standard place to store your programs, or sketches). Close the IDE when done.
+
+```
+sudo apt-get install ros-noetic-rosserial-arduino
+sudo apt-get install ros-noetic-rosserial
+```
+
+In the steps below, <sketchbook> is the directory where the Linux Arduino environment saves your sketches. Typically this is a directory called sketchbook or Arduino in your home directory. e.g cd ~/Arduino/libraries 
+
+**Make sure you source ROS from ROS-rover.** That period at the end is not a typo
+
+```
+  cd <sketchbook>/libraries
+  rm -rf ros_lib
+  rosrun rosserial_arduino make_libraries.py .
+```
+
+After restarting your IDE, you should see ros_lib listed under examples
