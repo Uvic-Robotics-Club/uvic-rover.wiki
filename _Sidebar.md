@@ -6,8 +6,6 @@
 
 [Setup Ubuntu](https://github.com/Uvic-Robotics-Club/ROS-rover/wiki/Setup-Ubuntu)
 
-[Install ROS](https://github.com/Uvic-Robotics-Club/ROS-rover/wiki/Install-ROS)
-
 [Fundamentals ROS](https://github.com/Uvic-Robotics-Club/ROS-rover/wiki/Fundamentals-of-ROS)
 
 ### General Tutorials 
