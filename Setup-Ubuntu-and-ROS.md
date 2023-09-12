@@ -47,8 +47,6 @@ Next you need to initialize your catkin workspace:
 cd ~/catkin_ws/src
 source /opt/ros/noetic/setup.bash
 catkin_init_workspace
-cd ..
-catkin_make
 ```
 
 Sourcing setup.bash gives your current terminal session access to ROS resources. If you want this done automatically for you add the following to your .bashrc file (which gets run every time you open a new bash terminal) by running this command:
@@ -67,7 +65,7 @@ rosdep install --from-paths ~/catkin_ws/src/ --ignore-src -y --rosdistro=noetic
 Now build:
 ```
 cd ~/catkin_ws
-catkin build
+catkin make
 ```
 
 Now that your catkin workspace is ready, you need to source the ROS setup files:
