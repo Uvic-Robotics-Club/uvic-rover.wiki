@@ -8,6 +8,8 @@
 
 [Git Workflow](https://github.com/Uvic-Robotics-Club/ROS-rover/wiki/Git-Workflow)
 
+[IDE Config](https://github.com/Uvic-Robotics-Club/uvic-rover/wiki/IDE-configuration)
+
 ### Dev Ops and Comms
 
 [Communication Design Document](https://github.com/Uvic-Robotics-Club/ROS-rover/wiki/Communication-Design-Document)
