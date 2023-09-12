@@ -65,7 +65,7 @@ rosdep install --from-paths ~/catkin_ws/src/ --ignore-src -y --rosdistro=noetic
 Now build:
 ```
 cd ~/catkin_ws
-catkin make
+catkin_make
 ```
 
 Now that your catkin workspace is ready, you need to source the ROS setup files:
