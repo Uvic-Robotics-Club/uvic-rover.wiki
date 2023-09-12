@@ -2,14 +2,11 @@
 
 ### ROS and Dev environment
 
-[Git Workflow](https://github.com/Uvic-Robotics-Club/ROS-rover/wiki/Git-Workflow)
-
 [Setup Ubuntu and ROS](https://github.com/Uvic-Robotics-Club/ROS-rover/wiki/Setup-Ubuntu-and-ROS)
 
 [Fundamentals ROS](https://github.com/Uvic-Robotics-Club/ROS-rover/wiki/Fundamentals-of-ROS)
 
-### General Tutorials 
-[example 2]
+[Git Workflow](https://github.com/Uvic-Robotics-Club/ROS-rover/wiki/Git-Workflow)
 
 ### Dev Ops and Comms
 
