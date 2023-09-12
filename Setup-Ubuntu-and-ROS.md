@@ -33,12 +33,11 @@ sudo apt update -y
 sudo apt install ros-noetic-desktop python3-catkin-tools python3-rosdep -y
 ```
 
-Then create a catkin workspace directory called "catkin_ws" in your home directory, and clone the ROS-rover repo into it (this doesn't have to be called "catkin_ws" and it doesn't have to be directly in your home directory, but these are the standards we use).
-
+Then create a catkin workspace directory called "catkin_ws" in your home directory, and clone the ROS-rover repo into it (this doesn't have to be called "catkin_ws" and it doesn't have to be directly in your home directory, but these are the standards we use). Also adding "uvic_rover" at the end will name the folder to uvic_rover.
 ```
 mkdir -p ~/catkin_ws/src
 cd ~/catkin_ws/src
-git clone https://github.com/Uvic-Robotics-Club/ROS-rover.git
+git clone https://github.com/Uvic-Robotics-Club/ROS-rover.git uvic_rover
 ```
 
 Next you need to initialize your catkin workspace:
