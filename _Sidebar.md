@@ -10,6 +10,11 @@
 
 [IDE Config](https://github.com/Uvic-Robotics-Club/uvic-rover/wiki/IDE-configuration)
 
+
+### Teleoperation
+
+[Moveit/Rviz](https://github.com/Uvic-Robotics-Club/uvic-rover/wiki/Moveit-and-Rviz)
+
 ### Dev Ops and Comms
 
 [Communication Design Document](https://github.com/Uvic-Robotics-Club/ROS-rover/wiki/Communication-Design-Document)
