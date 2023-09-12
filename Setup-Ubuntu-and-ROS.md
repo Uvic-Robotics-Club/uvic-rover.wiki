@@ -62,6 +62,8 @@ rosdep update
 rosdep install --from-paths ~/catkin_ws/src/ --ignore-src -y --rosdistro=noetic
 ```
 
+_Note: You might have to go scroll down and do the rosserial install before you do catkin_make, otherwise it will throw an error_
+
 Now build:
 ```
 cd ~/catkin_ws
