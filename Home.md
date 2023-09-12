@@ -8,7 +8,8 @@ Welcome to the UVic Robotics Software Team wiki! Check out the right sidebar for
 If you notice any part of this wiki being out-of-date, conflicting with something else, or just unclear, please let a lead know or open an issue with the documentation label.
 
 ## Important Links
-* [Get Started](https://github.com/Uvic-Robotics-Club/ROS-rover/wiki)
+* [Get Started](https://github.com/Uvic-Robotics-Club/ROS-rover/wiki/Setup-Ubuntu-and-ROS)
+* [Git / PR workflow ](https://github.com/Uvic-Robotics-Club/Test)
 
 ## Contact
 
