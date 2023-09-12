@@ -44,9 +44,11 @@ git clone https://github.com/Uvic-Robotics-Club/ROS-rover.git
 Next you need to initialize your catkin workspace:
 
 ```
-cd ~/catkin_ws
+cd ~/catkin_ws/src
 source /opt/ros/noetic/setup.bash
-catkin init
+catkin_init_workspace
+cd ..
+catkin_make
 ```
 
 Sourcing setup.bash gives your current terminal session access to ROS resources. If you want this done automatically for you add the following to your .bashrc file (which gets run every time you open a new bash terminal) by running this command:
