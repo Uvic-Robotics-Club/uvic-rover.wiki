@@ -17,6 +17,8 @@
 
 ### Dev Ops and Comms
 
+[Updating CI](https://github.com/Uvic-Robotics-Club/ROS-rover/wiki/Updating-CI)
+
 [Communication Design Document](https://github.com/Uvic-Robotics-Club/ROS-rover/wiki/Communication-Design-Document)
 
 [Serial Communication](https://github.com/Uvic-Robotics-Club/ROS-rover/wiki/Serial-Communication)
@@ -26,8 +28,6 @@
 [Setting up the Base Station](https://github.com/Uvic-Robotics-Club/ROS-rover/wiki/Setting-up-the-Base-Station)
 
 [Setting up RocketM2]
-
-[Updating CI](https://github.com/Uvic-Robotics-Club/ROS-rover/wiki/Updating-CI)
 
 ### Embedded Software
 [System Diagram]
