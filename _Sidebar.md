@@ -19,7 +19,7 @@
 
 [Updating CI](https://github.com/Uvic-Robotics-Club/ROS-rover/wiki/Updating-CI)
 
-[Communication Design Document](https://github.com/Uvic-Robotics-Club/ROS-rover/wiki/Communication-Design-Document)
+[Communication Design Document](https://github.com/Uvic-Robotics-Club/uvic-rover/wiki/Connecting-to-Rover-Remotely-(Communication))
 
 [Serial Communication](https://github.com/Uvic-Robotics-Club/ROS-rover/wiki/Serial-Communication)
 
