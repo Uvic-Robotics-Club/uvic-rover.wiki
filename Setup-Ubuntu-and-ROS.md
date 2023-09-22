@@ -12,6 +12,14 @@ I personally have the Ubuntu 20.04 lts natively (this is the base station comput
 
 This tutorial is pretty good. Just make sure you download the **ubuntu 20.04 ISO**
 
+The ISO is the thing you upload into the VirtualBox 
+
+
+Link to ubuntu 20.04 ISO https://releases.ubuntu.com/focal/
+
+![image](https://github.com/Uvic-Robotics-Club/uvic-rover/assets/42494981/558e5412-6949-4879-9dc4-4c2fc6b922be)
+
+Tutorial to set up virtual machine:
 https://ubuntu.com/tutorials/how-to-run-ubuntu-desktop-on-a-virtual-machine-using-virtualbox#1-overview
 
 
