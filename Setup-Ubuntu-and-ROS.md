@@ -22,13 +22,6 @@ Link to ubuntu 20.04 ISO https://releases.ubuntu.com/focal/
 Tutorial to set up virtual machine:
 https://ubuntu.com/tutorials/how-to-run-ubuntu-desktop-on-a-virtual-machine-using-virtualbox#1-overview
 
-
-
-## Set Up Your SSH Key (Optional)
-To clone our code repository from Github, you need to add SSH keys so that Github can authenticate you. If you just installed Ubuntu, this will not be configured automatically.
-
-Github explains the SSH process [here](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/adding-a-new-ssh-key-to-your-github-account). Make sure to complete the linked prerequisites to generate an SSH key on your machine. Then add the key to your Github account following the instructions on the page.
-
 ## Install ROS
 
 This is the recommended way to install ROS and the only one we will guarantee full support for.
@@ -68,8 +61,6 @@ sudo rosdep init
 rosdep update
 rosdep install --from-paths ~/catkin_ws/src/ --ignore-src -y --rosdistro=noetic
 ```
-
-**_Note: You might have to go scroll down and do the rosserial install before you do catkin_make, otherwise it will throw an error_**
 
 Now build:
 ```
