@@ -96,7 +96,7 @@ sudo apt-get install ros-noetic-rosserial
 
 In the steps below, <sketchbook> is the directory where the Linux Arduino environment saves your sketches. Typically this is a directory called sketchbook or Arduino in your home directory. e.g cd ~/Arduino/libraries 
 
-**Make sure you source ROS from ROS-rover.** That period at the end is not a typo
+**Make sure you source ROS** That period at the end is not a typo
 
 ```
   cd <sketchbook>/libraries
