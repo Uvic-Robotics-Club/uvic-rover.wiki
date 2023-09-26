@@ -13,3 +13,8 @@ Launch the urdf file for the arm
 ```
 roslaunch uvic_rover display.launch model:='$(find uvic_rover)/rover_description/UVicArm.urdf'
 ```
+
+This also works to launch the arm for now, since the default in the file is set to UVicArm.urdf
+```
+roslaunch uvic_rover display.launch
+```
