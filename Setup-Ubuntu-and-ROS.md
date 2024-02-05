@@ -22,6 +22,14 @@ Link to ubuntu 20.04 ISO https://releases.ubuntu.com/focal/
 Tutorial to set up virtual machine:
 https://ubuntu.com/tutorials/how-to-run-ubuntu-desktop-on-a-virtual-machine-using-virtualbox#1-overview
 
+**Note:** You may need to turn off a setting in your BIOS if you haven't already, to enable virtualization and runs these VMs. 
+[Why my VM is returning error](https://www.partitionwizard.com/partitionmanager/amd-v-is-disabled-in-the-bios.html)
+
+Example of this:
+
+<img src="https://github.com/Uvic-Robotics-Club/uvic-rover/assets/42494981/2874ab7f-0c6a-426a-83e4-63d25d6d5536" width="500">
+
+
 ## Install ROS
 
 This is the recommended way to install ROS and the only one we will guarantee full support for.
