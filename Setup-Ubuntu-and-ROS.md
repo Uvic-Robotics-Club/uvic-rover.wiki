@@ -46,7 +46,7 @@ Then create a catkin workspace directory called "catkin_ws" in your home directo
 ```
 mkdir -p ~/catkin_ws/src
 cd ~/catkin_ws/src
-git clone https://github.com/Uvic-Robotics-Club/ROS-rover.git uvic_rover
+git clone https://github.com/Uvic-Robotics-Club/uvic-rover.git uvic_rover
 ```
 
 Next you need to initialize your catkin workspace:
