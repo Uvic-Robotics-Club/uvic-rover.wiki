@@ -42,6 +42,8 @@ sudo apt update -y
 sudo apt install ros-noetic-desktop python3-catkin-tools python3-rosdep -y
 ```
 
+## Create your catkin_ws and compile uvic_rover
+
 Then create a catkin workspace directory called "catkin_ws" in your home directory, and clone the ROS-rover repo into it (this doesn't have to be called "catkin_ws" and it doesn't have to be directly in your home directory, but these are the standards we use). Also adding "uvic_rover" at the end will name the folder to uvic_rover.
 ```
 mkdir -p ~/catkin_ws/src
@@ -55,12 +57,6 @@ Next you need to initialize your catkin workspace:
 cd ~/catkin_ws/src
 source /opt/ros/noetic/setup.bash
 catkin_init_workspace
-```
-
-Sourcing setup.bash gives your current terminal session access to ROS resources. If you want this done automatically for you add the following to your .bashrc file (which gets run every time you open a new bash terminal) by running this command:
-
-```
-echo "source /opt/ros/noetic/setup.bash" >> ~/.bashrc
 ```
 
 Now use rosdep to install all necessary dependencies:
