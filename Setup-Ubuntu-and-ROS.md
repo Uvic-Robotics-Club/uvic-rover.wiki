@@ -34,6 +34,10 @@ Example of this:
 
 This is the recommended way to install ROS and the only one we will guarantee full support for.
 
+Go through this installation but there is a summary below:
+
+https://wiki.ros.org/ROS/Installation
+
 ```
 sudo apt install curl git git-lfs python3-pip -y
 sudo sh -c 'echo "deb http://packages.ros.org/ros/ubuntu $(lsb_release -sc) main" > /etc/apt/sources.list.d/ros-latest.list'
