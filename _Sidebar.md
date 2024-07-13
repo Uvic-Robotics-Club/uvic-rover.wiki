@@ -32,6 +32,7 @@
 ### Embedded Software
 [System Diagram]
 [Drive train and Arm]
+[Phidget Drivers]
 
 ### Navigation
 [Cameras]
