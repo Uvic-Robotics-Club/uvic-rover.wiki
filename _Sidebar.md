@@ -32,7 +32,8 @@
 ### Embedded Software
 [System Diagram]
 [Drive train and Arm]
-[Phidget Drivers]
+
+[Phidget Drivers](https://github.com/Uvic-Robotics-Club/uvic-rover/wiki/Phidget-Drivers)
 
 ### Navigation
 [Cameras]
