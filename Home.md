@@ -13,7 +13,6 @@ If you notice any part of this wiki being out-of-date, conflicting with somethin
 
 ## Contact
 
-Reach out to the 2023-2024 Software Branch Lead, Joshua Blanch via discord (squirtlesquad9012) or email joshuamblanch@gmail.com
 Reach out to the club directly at uvic.robotics@gmail.com
 
 ## Inclusivity
